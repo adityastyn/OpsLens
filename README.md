@@ -15,9 +15,9 @@
 ---
 
 <!-- body -->
-> **Team Sentient Screens** · Winner, Schneider Electric HMI Hackathon (Innovation Marathon), SRM Institute of Science and Technology, 10 September 2026 · Problem statement **PS1 — AI-Powered Runtime Copilot for Industrial HMI**.
+> **Team Sentient Screens** · Winner, Schneider Electric HMI Hackathon (Innovation Marathon), 10 September 2026 · Problem statement **PS1 — AI-Powered Runtime Copilot for Industrial HMI**.
 >
-> OpsLens is a student prototype. It is not a Schneider Electric product and is not deployed at any plant.
+> OpsLens is a prototype. It is not a Schneider Electric product and is not deployed at any plant.
 
 An HMI tells the operator *that* an alarm is active. OpsLens reconstructs **the story behind the alarm**: which readings moved first, which equipment is involved, what the plant's SOP says the limits are, how far the process is from the next escalation, which procedure applies, and how the operator will know the problem is fixed — with every number calculated in Python and every procedure step copied verbatim from the cited SOP page.
 
