@@ -1,5 +1,20 @@
-# OpsLens — AI-assisted, evidence-based incident investigation and decision support for wastewater treatment plants
+<p align="center">
+  <a href="https://adityastyn-portfolio.vercel.app/#/projects"><img src=".github/assets/banner.svg" alt="OpsLens" width="100%"></a>
+</p>
 
+<p align="center">
+  <img src=".github/assets/stack.svg" alt="Python · FastAPI · React · Vite · LLM · RAG · OPC UA · SQLite" height="36">
+</p>
+
+<p align="center">
+  <b>OpsLens</b> — Evidence-based alarm investigation and operator decision support for wastewater treatment HMIs. 1st place, Schneider Electric HMI Hackathon.
+  <br><br>
+  <a href="https://adityastyn-portfolio.vercel.app"><b>Portfolio</b></a> &nbsp;·&nbsp; <a href="https://github.com/adityastyn"><b>GitHub</b></a> &nbsp;·&nbsp; <a href="https://linkedin.com/in/aditya-satyanarayanan"><b>LinkedIn</b></a>
+</p>
+
+---
+
+<!-- body -->
 > **Team Sentient Screens** · Winner, Schneider Electric HMI Hackathon (Innovation Marathon), SRM Institute of Science and Technology, 10 September 2026 · Problem statement **PS1 — AI-Powered Runtime Copilot for Industrial HMI**.
 >
 > OpsLens is a student prototype. It is not a Schneider Electric product and is not deployed at any plant.
@@ -166,3 +181,10 @@ opslens/
 ## License
 
 MIT
+<!-- /body -->
+
+---
+
+<p align="center">
+  <a href="https://adityastyn-portfolio.vercel.app"><img src=".github/assets/footer.svg" alt="Aditya Satyanarayanan · portfolio" width="100%"></a>
+</p>
