@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <b>OpsLens</b> — Evidence-based alarm investigation and operator decision support for wastewater treatment HMIs. 1st place, Schneider Electric HMI Hackathon.
+  <b>OpsLens</b> — Evidence-based alarm investigation and operator decision support for wastewater treatment HMIs.
   <br><br>
   <a href="https://adityastyn-portfolio.vercel.app"><b>Portfolio</b></a> &nbsp;·&nbsp; <a href="https://github.com/adityastyn"><b>GitHub</b></a> &nbsp;·&nbsp; <a href="https://linkedin.com/in/aditya-satyanarayanan"><b>LinkedIn</b></a>
 </p>
